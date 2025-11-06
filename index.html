@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Hotel</title>
+</head>
+<body>
+    <h1>Formulario de Reservas</h1>
+    <form action="procesar_reserva.html" method="post">
+
+        <fieldset>
+            <legend>Información de contacto</legend>
+            <label for="nombre">Nombre completo:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Fechas de estancia</legend>
+            <label for="fecha_entrada">Fecha de entrada:</label><br>
+            <input type="date" id="fecha_entrada" name="fecha_entrada" required><br><br>
+
+            <label for="fecha_salida">Fecha de salida:</label><br>
+            <input type="date" id="fecha_salida" name="fecha_salida" required><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Huéspedes</legend>
+            <label for="adultos">Número de adultos:</label><br>
+            <input type="number" id="adultos" name="adultos" min="1" required><br><br>
+
+            <label for="ninos">Número de niños:</label><br>
+            <input type="number" id="ninos" name="ninos" min="0"><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Tipo de habitación</legend>
+            <select id="habitacion" name="habitacion" required>
+                <option value="">Seleccione una opción</option>
+                <option value="estandar">Estándar</option>
+                <option value="superior">Superior</option>
+                <option value="suite">Suite</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Servicios adicionales</legend>
+            <input type="checkbox" id="desayuno" name="servicios" value="desayuno">
+            <label for="desayuno">Desayuno incluido</label><br>
+
+            <input type="checkbox" id="traslado" name="servicios" value="traslado">
+            <label for="traslado">Traslado al aeropuerto</label><br>
+
+            <input type="checkbox" id="cama" name="servicios" value="cama">
+            <label for="cama">Cama supletoria</label><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Peticiones especiales</legend>
+            <label for="peticiones">Comentarios:</label><br>
+            <textarea id="peticiones" name="peticiones" rows="4" cols="40" placeholder="Opcional"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <input type="checkbox" id="politica" name="politica" required>
+            <label for="politica">He leído y acepto la política de cancelación</label>
+        </fieldset>
+
+        <br>
+        <button type="submit">Confirmar Reserva</button>
+        <button type="reset">Limpiar</button>
+
+    </form>
+</body>
+</html>
